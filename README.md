@@ -3,6 +3,8 @@
   <img src="images/header-light.svg" alt="Piyush Sharma, drawn as a maze. A search spreads around the letters and then traces the shortest route through them." width="100%">
 </picture>
 
+<br>
+
 I build software that finds its way: drones searching a forest, algorithms racing through mazes, a globe you can fly across. I am an M.Tech student at MANIT Bhopal with a B.Tech in Computer Science from VIT Bhopal.
 
 **[Connect on LinkedIn](https://www.linkedin.com/in/piyush-sharma-6a8541262/)**
@@ -48,13 +50,13 @@ Nothing to install and no sign-up.
 
 ## Skills
 
-| | |
-| --- | --- |
-| **Languages** | Python, JavaScript, TypeScript, Java, C++, C#, SQL |
-| **Web and 3D** | React, Next.js, three.js, MapLibre, Canvas, Tailwind CSS |
-| **Computer vision and simulation** | OpenCV, MediaPipe, Open3D, NumPy, Numba, Unity |
-| **Backend** | Node.js, Express, GraphQL, MongoDB, MySQL, Supabase, JWT authentication |
-| **Delivery** | Git, GitHub Actions, automated tests, shell scripting |
+<table>
+  <tr><th align="left">Languages</th><td>Python, JavaScript, TypeScript, Java, C++, C#, SQL</td></tr>
+  <tr><th align="left">Web and 3D</th><td>React, Next.js, three.js, MapLibre, Canvas, Tailwind CSS</td></tr>
+  <tr><th align="left">Computer vision and simulation</th><td>OpenCV, MediaPipe, Open3D, NumPy, Numba, Unity</td></tr>
+  <tr><th align="left">Backend</th><td>Node.js, Express, GraphQL, MongoDB, MySQL, Supabase, JWT authentication</td></tr>
+  <tr><th align="left">Delivery</th><td>Git, GitHub Actions, automated tests, shell scripting</td></tr>
+</table>
 
 ## More code
 
