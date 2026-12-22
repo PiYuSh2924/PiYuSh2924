@@ -7,7 +7,7 @@
 
 I build software that finds its way: drones searching a forest, algorithms racing through mazes, a globe you can fly across. I am an M.Tech student at MANIT Bhopal with a B.Tech in Computer Science from VIT Bhopal.
 
-**[Connect on LinkedIn](https://www.linkedin.com/in/piyush-sharma-6a8541262/)**
+**[Explore my skill map](https://piyush2924.github.io/portfolio/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/piyush-sharma-6a8541262/)**
 
 ## Try these in your browser
 
